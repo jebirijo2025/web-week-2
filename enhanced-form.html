@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+      line-height: 1.6;
+    }
+    header, footer {
+      background-color: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    main {
+      max-width: 900px;
+      margin: 20px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    section {
+      margin-bottom: 30px;
+    }
+    h2 {
+      color: #0077b6;
+      border-bottom: 2px solid #0077b6;
+      padding-bottom: 5px;
+    }
+    ul {
+      margin: 10px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 8px;
+      text-align: left;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+    form label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    input[type="checkbox"], input[type="radio"] {
+      width: auto;
+      margin-right: 5px;
+    }
+    fieldset {
+      border: 2px solid #0077b6;
+      padding: 15px;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+    legend {
+      padding: 0 10px;
+      font-weight: bold;
+      color: #0077b6;
+    }
+    input[type="submit"] {
+      background: #0077b6;
+      color: #fff;
+      border: none;
+      font-size: 16px;
+      padding: 10px;
+      margin-top: 20px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    input[type="submit"]:hover {
+      background: #023e8a;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1> Student Registration Portal</h1>
+    <p>Register now to join our exciting learning journey!</p>
+  </header>
+
+  <main>
+    <!--  Section 1: Content with Lists -->
+    <section>
+      <h2>Why Register?</h2>
+      <p>Joining our school community provides you with:</p>
+      <ul>
+        <li>Access to expert instructors and personalized mentorship.</li>
+        <li>Hands-on projects and practical skills development.</li>
+        <li>Certification upon successful course completion.</li>
+      </ul>
+    </section>
+
+    <!-- Section 2: Table Example -->
+    <section>
+      <h2>Available Courses</h2>
+      <table>
+        <tr>
+          <th>Course Name</th>
+          <th>Duration</th>
+          <th>Level</th>
+        </tr>
+        <tr>
+          <td>Web Development</td>
+          <td>12 Weeks</td>
+          <td>Beginner</td>
+        </tr>
+        <tr>
+          <td>Database Design</td>
+          <td>10 Weeks</td>
+          <td>Intermediate</td>
+        </tr>
+        <tr>
+          <td>Cyber Security</td>
+          <td>8 Weeks</td>
+          <td>Advanced</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Section 3: Media Example -->
+    <section>
+      <h2>Our Learning Environment</h2>
+      <img src="students image.jpg" alt="Students learning in a classroom">
+    </section>
+
+    <!-- 📬 Section 4: Registration Form -->
+    <section>
+      <h2>Student Registration Form</h2>
+      <form action="/submit" method="post" autocomplete="on">
+        
+        <fieldset>
+          <legend>Personal Details</legend>
+
+          <label for="fullname">Full Name:</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required minlength="3">
+
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+          <label for="phone">Phone Number:</label>
+          <input type="tel" id="phone" name="phone" placeholder="+1234567890" pattern="[0-9+]{10,15}" required>
+
+          <label for="dob">Date of Birth:</label>
+          <input type="date" id="dob" name="dob" required>
+
+          <label for="gender">Gender:</label>
+          <select id="gender" name="gender" required>
+            <option value="">-- Select Gender --</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend>Course Selection</legend>
+
+          <label for="course">Selected Course (readonly):</label>
+          <input type="text" id="course" name="course" value="Web Development" readonly>
+
+          <label>Skills (choose all that apply):</label>
+          <input type="checkbox" id="html" name="skills" value="HTML"> HTML
+          <input type="checkbox" id="css" name="skills" value="CSS"> CSS
+          <input type="checkbox" id="js" name="skills" value="JavaScript"> JavaScript
+
+          <label>Preferred Contact Method:</label>
+          <input type="radio" id="contact_email" name="contact" value="Email" required> Email
+          <input type="radio" id="contact_phone" name="contact" value="Phone"> Phone
+        </fieldset>
+
+        <fieldset>
+          <legend>Additional Information</legend>
+
+          <label for="bio">Short Bio:</label>
+          <textarea id="bio" name="bio" rows="4" placeholder="Tell us about yourself..." minlength="10"></textarea>
+        </fieldset>
+
+        <input type="submit" value="Submit Registration">
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Student Registration Portal | All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
